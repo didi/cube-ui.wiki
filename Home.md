@@ -89,3 +89,19 @@ cube-ui 的某些组件有着很好的扩展性，我们可以根据实际场景
 cube-ui 底层依赖了 [Vue](https://github.com/vuejs/vue) 和 [better-scroll](https://github.com/ustbhuangyi/better-scroll/)，并依赖了一系列工具做了构建部署、单元测试等工作；在这些基础上，cube-ui 实现了一系列的组件，如图所示：
 
 ![enter image description here](http://webapp.didistatic.com/static/webapp/shield/cube-ui-structure.png)
+
+## 展望
+
+未来我们会持续对 cube-ui 迭代和优化，包括但不限于以下几个方向：
+
+- 丰富组件库
+   
+   我们会考虑根据滴滴内部的需求以及社区的反馈开发更多通用的组件。
+  
+- 支持换肤功能
+  
+  我们会对换肤功能做很好的支持，和 UI 团队配合设计出几套皮肤，同时也支持自定义皮肤能力。
+
+- 支持 TypeScript/Flow
+    
+    静态类型检查作为未来的趋势，cube-ui 也会考虑对它们的支持。
