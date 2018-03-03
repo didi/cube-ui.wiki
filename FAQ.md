@@ -5,3 +5,7 @@ A: 在一次上拉加载事件派发之后，只有当 data 数据发生了变�
 **2. 有年月日选择器组件吗？**
 
 A: 因为年月日选择器可以用 CascadePicker 级联选择器组件比较方便的实现，所以目前没有专门做一个年月日选择器。关于如何用 CascadePicker 实现可以参考我们示例中写的 [data-picker](https://github.com/didi/cube-ui/blob/dev/example/components/date-picker.vue)。
+
+**3. Silde 组件的渲染数组变了，视图却没有更新？**
+
+A: 必须要把渲染数组传入 Slide 的 data 属性，组件内部才会监听你的渲染数组自动更新。
