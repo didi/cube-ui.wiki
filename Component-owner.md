@@ -5,7 +5,7 @@
 * Toolbar：AmyFoxFN
 ### form
 * Checkbox：tank0317
-* CheckboxGroup,
+* CheckboxGroup：tank0317
 * Radio：tank0317
 * Input：tank0317
 * Textarea：tank0317
